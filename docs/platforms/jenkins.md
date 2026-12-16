@@ -152,7 +152,7 @@ Jenkins sets these variables automatically in multibranch pipeline builds:
 ```groovy
 // Jenkinsfile
 pipeline {
-    agent { docker { image 'rinekri/karandash:latest' } }
+    agent { docker { image 'kodeandroid/karandash:latest' } }
     stages {
         stage('Karandash') {
             when { changeRequest() }
@@ -171,7 +171,7 @@ pipeline {
 ```groovy
 // Jenkinsfile
 pipeline {
-    agent { docker { image 'rinekri/karandash:latest' } }
+    agent { docker { image 'kodeandroid/karandash:latest' } }
     stages {
         stage('Karandash') {
             when { changeRequest() }

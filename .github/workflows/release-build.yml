@@ -139,8 +139,8 @@ jobs:
             BRIDGE_JAR_FILE=plugins/loader/jar-bridge/build/libs/karandash-jar-bridge.jar
             VERSION=${{ needs.meta.outputs.version }}
           tags: |
-            rinekri/karandash:${{ needs.meta.outputs.tag }}
-            rinekri/karandash:latest
+            kodeandroid/karandash:${{ needs.meta.outputs.tag }}
+            kodeandroid/karandash:latest
 
   docker-jvm:
     needs: [meta, build]
@@ -168,8 +168,8 @@ jobs:
             JAR_FILE=cli/build/libs/karandash.jar
             VERSION=${{ needs.meta.outputs.version }}
           tags: |
-            rinekri/karandash:${{ needs.meta.outputs.tag }}-jvm
-            rinekri/karandash:latest-jvm
+            kodeandroid/karandash:${{ needs.meta.outputs.tag }}-jvm
+            kodeandroid/karandash:latest-jvm
 
   # macOS host: the SDK modules declare every native target, and only a Mac builds the Apple klibs.
   maven:
@@ -253,7 +253,7 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ needs.meta.outputs.tag }}
-          IMAGE: rinekri/karandash
+          IMAGE: kodeandroid/karandash
         run: |
           cat > "$RUNNER_TEMP/notes.md" <<NOTES
           ## Downloads

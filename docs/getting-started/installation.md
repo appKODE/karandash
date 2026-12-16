@@ -20,16 +20,16 @@ Release files: `karandash.jar` (Java 17+), `karandash-linux-x64`, `karandash-mac
 
 ## Docker
 
-Images are on Docker Hub as `rinekri/karandash`:
+Images are on Docker Hub as `kodeandroid/karandash`:
 
 | Tag | Contents |
 |-----|----------|
-| `rinekri/karandash:v1.0.1` | native binary, `linux/amd64` |
-| `rinekri/karandash:v1.0.1-jvm` | JVM, `linux/amd64` and `linux/arm64` |
+| `kodeandroid/karandash:v1.0.1` | native binary, `linux/amd64` |
+| `kodeandroid/karandash:v1.0.1-jvm` | JVM, `linux/amd64` and `linux/arm64` |
 | `latest`, `latest-jvm` | the newest release |
 
 ```bash
-docker run --rm -v "$PWD:/work" -w /work rinekri/karandash:v1.0.1 validate --help
+docker run --rm -v "$PWD:/work" -w /work kodeandroid/karandash:v1.0.1 validate --help
 ```
 
 The binary is on `PATH` as `karandash`, so the image works directly as a CI job image.
@@ -48,7 +48,7 @@ See [GitHub](../platforms/github.md) for the inputs and the runner requirements.
 
 ```yaml
 karandash-validate:
-  image: rinekri/karandash:v1.0.1
+  image: kodeandroid/karandash:v1.0.1
   script:
     - karandash validate --config .karandash/config.yaml
   rules:

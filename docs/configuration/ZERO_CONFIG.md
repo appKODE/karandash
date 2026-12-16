@@ -211,7 +211,7 @@ Perfect for:
 ```yaml
 karandash-validate:
   stage: test
-  image: rinekri/karandash:latest
+  image: kodeandroid/karandash:latest
   rules:
     - if: $CI_MERGE_REQUEST_IID
   script:
@@ -232,7 +232,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Validate PR
-        uses: docker://rinekri/karandash:latest
+        uses: docker://kodeandroid/karandash:latest
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
@@ -302,7 +302,7 @@ A: No. Zero-config provides fixed defaults. To customize, create a config file w
 
 **Q: Do zero-config rules change between versions?**
 
-A: Defaults may improve in major versions. Pin your Docker image tag (`rinekri/karandash:v1.0.1`) for stability.
+A: Defaults may improve in major versions. Pin your Docker image tag (`kodeandroid/karandash:v1.0.1`) for stability.
 
 **Q: Can I use zero-config with custom plugins?**
 

@@ -2184,7 +2184,7 @@ jobs:
 ```yaml
 karandash-ai-review:
   stage: review
-  image: rinekri/karandash:latest
+  image: kodeandroid/karandash:latest
   script:
     - karandash validate
       --mr-id $CI_MERGE_REQUEST_IID

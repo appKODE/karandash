@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Changed: Docker images are published as `kodeandroid/karandash` (Docker Hub); `v1.0.0`, `v1.0.1` and their `-jvm`
+  variants are available there with the same digests.
+
 ## [1.0.1] - 2026-11-15
 
 - Fixed: the SDK is now published to Maven Central; 1.0.0 was released without it.

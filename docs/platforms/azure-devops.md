@@ -232,7 +232,7 @@ pr:
 pool:
   vmImage: 'ubuntu-latest'
 
-container: rinekri/karandash:latest
+container: kodeandroid/karandash:latest
 
 steps:
   - script: karandash validate
@@ -360,7 +360,7 @@ steps:
   - script: |
       docker run \
         -e AZURE_DEVOPS_TOKEN=$(System.AccessToken) \
-        rinekri/karandash:latest karandash validate
+        kodeandroid/karandash:latest karandash validate
     displayName: 'Karandash PR Validation'
     env:
       AZURE_DEVOPS_TOKEN: $(System.AccessToken)

@@ -5,13 +5,13 @@
 
 # ── Option A: Docker image (recommended) ────────────────────────────────────
 #
-# Uses the karandash image from Docker Hub: rinekri/karandash:vX (native binary)
-# or rinekri/karandash:vX-jvm (JVM). No download or JRE needed.
+# Uses the karandash image from Docker Hub: kodeandroid/karandash:vX (native binary)
+# or kodeandroid/karandash:vX-jvm (JVM). No download or JRE needed.
 
 karandash-validate:
   stage: test
   image:
-    name: rinekri/karandash:v1.0.0
+    name: kodeandroid/karandash:v1.0.0
     pull_policy: if-not-present
   script:
     - karandash validate --config .karandash/config.yaml

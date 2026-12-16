@@ -71,7 +71,7 @@ java -jar karandash.jar --version
 
 Native binaries (`karandash-linux-x64`, `karandash-macos-arm64`, `karandash-macos-x64`, `karandash-windows-x64.exe`) are attached to the same release; swap the file name.
 
-**Docker:** `rinekri/karandash:v1.0.1` (native binary) and `rinekri/karandash:v1.0.1-jvm` on Docker Hub; `latest` and `latest-jvm` track the newest release.
+**Docker:** `kodeandroid/karandash:v1.0.1` (native binary) and `kodeandroid/karandash:v1.0.1-jvm` on Docker Hub; `latest` and `latest-jvm` track the newest release.
 
 See the [installation guide](docs/getting-started/installation.md) for all options, or the [documentation site](https://appkode.github.io/karandash).
 
@@ -196,7 +196,7 @@ jobs:
 ```yaml
 karandash:
   stage: test
-  image: rinekri/karandash:v1.0.1
+  image: kodeandroid/karandash:v1.0.1
   rules:
     - if: $CI_MERGE_REQUEST_IID
   script:

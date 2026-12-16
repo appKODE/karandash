@@ -28,7 +28,7 @@ class InstallDocsTest {
     fun `install docs point at the GitHub release and the Docker Hub image the release job publishes`() {
         installDocs.forEach { file ->
             val text = DocsSupport.read(file)
-            listOf("github.com/appKODE/karandash/releases/download/", "SHA256SUMS", "rinekri/karandash:v").forEach {
+            listOf("github.com/appKODE/karandash/releases/download/", "SHA256SUMS", "kodeandroid/karandash:v").forEach {
                 assertContains(text, it, message = file)
             }
             listOf("packages/generic", "PRIVATE-TOKEN").forEach {

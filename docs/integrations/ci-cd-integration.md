@@ -223,7 +223,7 @@ Integrate Karandash into GitLab pipelines with SAST integration.
 ### Prerequisites
 
 1. **GitLab repository** with CI/CD enabled
-2. **Docker executor** for the `rinekri/karandash` image from Docker Hub, or a Java 17+ image for the JAR
+2. **Docker executor** for the `kodeandroid/karandash` image from Docker Hub, or a Java 17+ image for the JAR
 3. **Karandash configuration** (`.karandash/config.yaml` in repository root)
 4. **GitLab account** with merge request pipelines enabled
 
@@ -236,7 +236,7 @@ Integrate Karandash into GitLab pipelines with SAST integration.
    karandash-validate:
      stage: test
      image:
-       name: rinekri/karandash:v1.0.1      # native binary; rinekri/karandash:v1.0.1-jvm for the JVM build
+       name: kodeandroid/karandash:v1.0.1      # native binary; kodeandroid/karandash:v1.0.1-jvm for the JVM build
        pull_policy: if-not-present
 
      rules:
@@ -254,7 +254,7 @@ Integrate Karandash into GitLab pipelines with SAST integration.
 #### Option 1b: Reusable Template
 
 Include the template straight from GitHub at a release tag; its inputs cover the config path, output format,
-stage and image (default `rinekri/karandash:v1.0.1`):
+stage and image (default `kodeandroid/karandash:v1.0.1`):
 
 ```yaml
 include:

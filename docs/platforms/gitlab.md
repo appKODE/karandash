@@ -239,7 +239,7 @@ export GITLAB_TOKEN="glpat-xxxxxxxxxxxxxxxxxxxx"
 # .gitlab-ci.yml
 karandash:
   stage: test
-  image: rinekri/karandash:latest
+  image: kodeandroid/karandash:latest
   rules:
     - if: $CI_MERGE_REQUEST_IID
   script:
@@ -254,7 +254,7 @@ karandash:
 # .gitlab-ci.yml
 karandash:
   stage: test
-  image: rinekri/karandash:latest
+  image: kodeandroid/karandash:latest
   rules:
     - if: $CI_MERGE_REQUEST_IID
   script:
@@ -269,7 +269,7 @@ karandash:
 # .gitlab-ci.yml
 karandash:
   stage: test
-  image: rinekri/karandash:latest
+  image: kodeandroid/karandash:latest
   rules:
     - if: $CI_MERGE_REQUEST_IID
   script:
@@ -443,7 +443,7 @@ docker run \
   -v /path/to/ca-cert.pem:/usr/local/share/ca-certificates/ca.crt \
   -e GITLAB_TOKEN=$GITLAB_TOKEN \
   -e CI_SERVER_URL=https://gitlab.example.com \
-  rinekri/karandash:latest karandash validate
+  kodeandroid/karandash:latest karandash validate
 ```
 
 **Fix for JAR:**
@@ -583,7 +583,7 @@ curl --header "PRIVATE-TOKEN: $GITLAB_TOKEN" \
 ```yaml
 karandash:
   stage: test
-  image: rinekri/karandash:latest
+  image: kodeandroid/karandash:latest
   rules:
     - if: $CI_MERGE_REQUEST_IID
   script:
@@ -598,7 +598,7 @@ stages:
 
 karandash:
   stage: validate
-  image: rinekri/karandash:latest
+  image: kodeandroid/karandash:latest
   rules:
     - if: $CI_MERGE_REQUEST_IID
   script:
