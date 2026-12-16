@@ -11,7 +11,7 @@
 #         config_path: '.karandash/config.yaml'
 #         format: 'sarif'
 #         stage: 'test'
-#         image: 'rinekri/karandash:v1.0.1'
+#         image: 'kodeandroid/karandash:v1.0.1'
 
 spec:
   inputs:
@@ -29,7 +29,7 @@ spec:
       default: 'test'
       description: 'Pipeline stage to run in'
     image:
-      default: 'rinekri/karandash:v1.0.1'
+      default: 'kodeandroid/karandash:v1.0.1'
       description: 'Karandash Docker image to use (Docker Hub; native binary on PATH as karandash)'
     allow_failure:
       type: boolean

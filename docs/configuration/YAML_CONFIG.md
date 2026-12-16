@@ -1282,7 +1282,7 @@ A: No. The parent config format must match the child config format (both YAML or
 
 A: Yes. Mount your config file or use environment variables:
    ```bash
-   docker run -v .karandash/config.yaml:/app/.karandash/config.yaml rinekri/karandash:latest karandash validate
+   docker run -v .karandash/config.yaml:/app/.karandash/config.yaml kodeandroid/karandash:latest karandash validate
    ```
 
 ## Related Documentation

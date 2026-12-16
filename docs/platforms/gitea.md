@@ -245,7 +245,7 @@ Woodpecker CI is commonly used with Gitea:
 # .woodpecker.yml
 pipeline:
   karandash:
-    image: rinekri/karandash:latest
+    image: kodeandroid/karandash:latest
     commands:
       - karandash validate --platform gitea --project "${CI_REPO}" --mr-id "${CI_COMMIT_PULL_REQUEST}"
     environment:
@@ -277,7 +277,7 @@ trigger:
 
 steps:
   - name: karandash
-    image: rinekri/karandash:latest
+    image: kodeandroid/karandash:latest
     environment:
       GITEA_URL: https://gitea.example.com
       GITEA_TOKEN:
@@ -293,7 +293,7 @@ steps:
 pipeline {
     agent {
         docker {
-            image 'rinekri/karandash:latest'
+            image 'kodeandroid/karandash:latest'
         }
     }
     environment {
@@ -639,7 +639,7 @@ env:
 ```yaml
 pipeline:
   karandash:
-    image: rinekri/karandash:latest
+    image: kodeandroid/karandash:latest
     secrets: [gitea_token]  # Explicitly declare
     environment:
       GITEA_TOKEN: ${GITEA_TOKEN}  # Reference secret

@@ -21,7 +21,7 @@
 # Push to Docker Hub:
 #   ./docker/karandash.sh login
 #   ./docker/karandash.sh images build
-#   ./docker/karandash.sh images push docker.io/${DOCKER_HUB_USERNAME:-rinekri}
+#   ./docker/karandash.sh images push docker.io/${DOCKER_HUB_USERNAME:-kodeandroid}
 #
 # Environment:
 #   KARANDASH_REGISTRY         - Local image prefix (default: karandash)
@@ -371,7 +371,7 @@ cmd_images_push() {
     if [ -z "$remote" ]; then
         err "Registry not specified. Usage:"
         err "  ./docker/karandash.sh images push <registry>"
-        err "  KARANDASH_REMOTE_REGISTRY=docker.io/${DOCKER_HUB_USERNAME:-rinekri} ./docker/karandash.sh images push"
+        err "  KARANDASH_REMOTE_REGISTRY=docker.io/${DOCKER_HUB_USERNAME:-kodeandroid} ./docker/karandash.sh images push"
         exit 1
     fi
 
@@ -437,7 +437,7 @@ Commands:
 Example workflow (push to Docker Hub):
   ./docker/karandash.sh login
   ./docker/karandash.sh images build
-  ./docker/karandash.sh images push docker.io/${DOCKER_HUB_USERNAME:-rinekri}
+  ./docker/karandash.sh images push docker.io/${DOCKER_HUB_USERNAME:-kodeandroid}
 
 Class-only test example:
   ./docker/karandash.sh test-class 'io.karandash.validators.MapsConfigE2ETest' :projects:navigator:linuxX64Test

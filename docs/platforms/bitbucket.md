@@ -196,7 +196,7 @@ pipelines:
     '**':
       - step:
           name: Karandash Validation
-          image: rinekri/karandash:latest
+          image: kodeandroid/karandash:latest
           script:
             - export BITBUCKET_TOKEN=$BITBUCKET_TOKEN
             - karandash validate
@@ -211,7 +211,7 @@ pipelines:
     '**':
       - step:
           name: Karandash Validation
-          image: rinekri/karandash:latest
+          image: kodeandroid/karandash:latest
           script:
             - >
               karandash validate
@@ -572,7 +572,7 @@ pipelines:
     '**':
       - step:
           name: PR Validation
-          image: rinekri/karandash:latest
+          image: kodeandroid/karandash:latest
           script:
             - karandash validate
 ```
@@ -586,7 +586,7 @@ pipelines:
     '**':
       - step:
           name: Karandash PR Validation
-          image: rinekri/karandash:latest
+          image: kodeandroid/karandash:latest
           script:
             - karandash validate --format json --output karandash-results.json
           artifacts:

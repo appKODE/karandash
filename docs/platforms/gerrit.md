@@ -347,7 +347,7 @@ docker run \
   -v /path/to/ca-cert.pem:/usr/local/share/ca-certificates/ca.crt \
   -e GERRIT_URL=$GERRIT_URL \
   -e GERRIT_TOKEN=$GERRIT_TOKEN \
-  rinekri/karandash:latest karandash validate
+  kodeandroid/karandash:latest karandash validate
 ```
 
 ---
@@ -415,7 +415,7 @@ reporters:
 pipeline {
     agent {
         docker {
-            image 'rinekri/karandash:latest'
+            image 'kodeandroid/karandash:latest'
         }
     }
     environment {
@@ -660,7 +660,7 @@ docker run \
   -v /path/to/ca-cert.pem:/usr/local/share/ca-certificates/ca.crt \
   -e GERRIT_URL=$GERRIT_URL \
   -e GERRIT_TOKEN=$GERRIT_TOKEN \
-  rinekri/karandash:latest karandash validate \
+  kodeandroid/karandash:latest karandash validate \
   --platform gerrit \
   --project "myproject" \
   --mr-id 12345
